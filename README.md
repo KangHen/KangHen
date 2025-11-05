@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hendri Argadiyanto</h1>
-<h3 align="center">💻 Expert PHP | Laravel | Angular | Ionic Developer</h3>
+<h3 align="center">💻 Expert PHP | Laravel | Angular | Vue | Ionic Developer</h3>
 
 <p align="center">
   I'm a passionate <b>Full Stack Developer</b> specializing in backend and frontend technologies.<br/>
