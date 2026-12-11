@@ -3,7 +3,7 @@
 
 <p align="center">
   I'm a passionate <b>Full Stack Developer</b> specializing in backend and frontend technologies.<br/>
-  With over <b>9+ years of experience</b> in backend (PHP, Laravel, CodeIgniter) and <b>7+ years</b> in frontend (Angular, Ionic, Vue, React).<br/>
+  With over <b>10+ years of experience</b> in backend (PHP, Laravel, CodeIgniter) and <b>8+ years</b> in frontend (Angular, Ionic, Vue, React).<br/>
   I love building clean, efficient, and scalable applications.
 </p>
 
