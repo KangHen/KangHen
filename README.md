@@ -10,7 +10,7 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently learning **Golang** and **React**
+- 🔭 Currently working with **AI Skills** and **Trae Editor**
 - 💬 Ask me about **Laravel, CodeIgniter, Ionic, Angular, Vue**
 - 📫 Reach me at: **hendriarga28@gmail.com**
 - ⚡ Fun fact: **I code with coffee ☕ and good vibes also read the documentations 🎧**
